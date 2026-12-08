@@ -1,0 +1,10 @@
+--- a/android/src/main/java/com/swmansion/rnscreens/CustomToolbar.kt
++++ b/android/src/main/java/com/swmansion/rnscreens/CustomToolbar.kt
+@@ -125,6 +125,7 @@
+         val topInset = getDecorViewTopInset(decorView)
+
+         if (topInset > 0) {
++            lastInsets = InsetsCompat.of(paddingLeft, topInset, paddingRight, paddingBottom)
+             applyExactPadding(paddingLeft, topInset, paddingRight, paddingBottom)
+         }
+     }
